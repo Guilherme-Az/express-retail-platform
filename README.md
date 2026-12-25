@@ -107,14 +107,6 @@ SUPPLY:1:1:150:0.9
 SUPPLY:1:2:2:1.2
 ```
 
-To run a test with file-based input and output:
-
-```bash
-java -Dimport=test.import -Din=test.in -Dout=test.outhyp \
-     -cp po-uilib.jar:erp-core/erp-core.jar:erp-app/erp-app.jar erp.app.App
-diff -b test.out test.outhyp
-```
-
 ## Project structure
 
 ```text
