@@ -6,7 +6,7 @@ The application's menus and messages are in Portuguese.
 
 ## The assignment
 
-The goal is to manage companies, clients, products, purchases and deliveries, and to notify clients about their orders. The full specification is available.
+The goal is to manage companies, clients, products, purchases and deliveries, and to notify clients about their orders.
 
 ### Products
 

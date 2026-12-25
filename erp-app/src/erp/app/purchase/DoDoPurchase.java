@@ -22,7 +22,6 @@ class DoDoPurchase extends Command<ErpManager> {
 
     DoDoPurchase(ErpManager receiver) {
         super(Label.DO_PURCHASE, receiver);
-        //FIXME maybe define fields
         addStringField("clientId", erp.app.client.Prompt.clientId());
         addIntegerField("companyId", erp.app.company.Prompt.companyId());
     }
